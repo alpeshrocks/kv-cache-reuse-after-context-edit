@@ -1,0 +1,17 @@
+model qwen-0.5b: memory file of 40 lines; 4 lines inserted after line 12.
+
+Question about the edited fact, locker B-755, true code 37765
+policy       prefilled  KL to exact  answer
+full               762            -  '37765'
+prefix             512       0.0000  '37765'
+scr_rope            64       0.0005  '37765'
+scr_norope          64       0.0003  '37765'
+append              64       0.0044  '37765'
+
+Question about the suffix fact, locker G-823, true code 83209
+policy       prefilled  KL to exact  answer
+full               762            -  '37765'
+prefix             512       0.0004  '37765'
+scr_rope            64       1.5958  '25209'
+scr_norope          64       2.3339  '15820'
+append              64       3.9472  '15820'
