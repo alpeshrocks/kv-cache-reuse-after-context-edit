@@ -15,7 +15,7 @@ concurrency:
 jobs:
   check:
     # MLX needs Apple silicon; the tests use a tiny random model, never downloaded weights.
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
